@@ -4,8 +4,9 @@
 #include "LinkedListVisualizer.h"
 #include "StackVisualizer.h"
 #include "CircularQueueVisualizer.h"
+//command to start if on windows: g++ -std=c++17 main.cpp ArrayVisualizer.cpp LinkedListVisualizer.cpp StackVisualizer.cpp CircularQueueVisualizer.cpp -o visualizer.exe && visualizer.exe
 //command to start: g++ -std=c++17 main.cpp ArrayVisualizer.cpp LinkedListVisualizer.cpp StackVisualizer.cpp CircularQueueVisualizer.cpp -o visualizer && ./visualizer
-//command for terminal: Control + `
+//command for terminal: Control, +, `
 using namespace std;
 
 void runArrayMenu(){
